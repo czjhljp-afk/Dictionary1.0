@@ -1,0 +1,9 @@
+bin/
+obj/
+*.log
+*.user
+*.suo
+.vs/
+*.slnx
+sound.zip
+Dictionary.csproj.user
